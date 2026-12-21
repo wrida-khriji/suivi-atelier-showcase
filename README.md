@@ -47,4 +47,4 @@ Pilotage de bout en bout : recueil des besoins auprès des techniciens et de la 
 ---
 
 **Wrida Khriji** · Ingénieure en Technologies Avancées
-[Portfolio](https://wridakhriji-wq.github.io) · [LinkedIn](https://www.linkedin.com/in/wrida-khriji-465916253)
+[Portfolio](https://wrida-khriji.github.io) · [LinkedIn](https://www.linkedin.com/in/wrida-khriji-465916253)
